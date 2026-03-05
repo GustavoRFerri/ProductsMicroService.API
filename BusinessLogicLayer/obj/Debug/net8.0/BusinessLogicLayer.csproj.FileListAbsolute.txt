@@ -1,0 +1,15 @@
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\ProductsMicroService.API\BusinessLogicLayer\bin\Debug\net8.0\BusinessLogicLayer.deps.json
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\ProductsMicroService.API\BusinessLogicLayer\bin\Debug\net8.0\BusinessLogicLayer.dll
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\ProductsMicroService.API\BusinessLogicLayer\bin\Debug\net8.0\BusinessLogicLayer.pdb
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\ProductsMicroService.API\BusinessLogicLayer\obj\Debug\net8.0\BusinessLogicLayer.csproj.AssemblyReference.cache
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\ProductsMicroService.API\BusinessLogicLayer\obj\Debug\net8.0\BusinessLogicLayer.GeneratedMSBuildEditorConfig.editorconfig
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\ProductsMicroService.API\BusinessLogicLayer\obj\Debug\net8.0\BusinessLogicLayer.AssemblyInfoInputs.cache
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\ProductsMicroService.API\BusinessLogicLayer\obj\Debug\net8.0\BusinessLogicLayer.AssemblyInfo.cs
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\ProductsMicroService.API\BusinessLogicLayer\obj\Debug\net8.0\BusinessLogicLayer.csproj.CoreCompileInputs.cache
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\ProductsMicroService.API\BusinessLogicLayer\obj\Debug\net8.0\BusinessLogicLayer.dll
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\ProductsMicroService.API\BusinessLogicLayer\obj\Debug\net8.0\refint\BusinessLogicLayer.dll
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\ProductsMicroService.API\BusinessLogicLayer\obj\Debug\net8.0\BusinessLogicLayer.pdb
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\ProductsMicroService.API\BusinessLogicLayer\obj\Debug\net8.0\ref\BusinessLogicLayer.dll
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\ProductsMicroService.API\BusinessLogicLayer\bin\Debug\net8.0\DataAccessLayer.dll
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\ProductsMicroService.API\BusinessLogicLayer\bin\Debug\net8.0\DataAccessLayer.pdb
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\ProductsMicroService.API\BusinessLogicLayer\obj\Debug\net8.0\Business.450209FB.Up2Date

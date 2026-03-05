@@ -1,0 +1,14 @@
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\ProductsMicroService.API\DataAccessLayer\bin\Debug\net8.0\DataAccessLayer.deps.json
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\ProductsMicroService.API\DataAccessLayer\bin\Debug\net8.0\DataAccessLayer.dll
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\ProductsMicroService.API\DataAccessLayer\bin\Debug\net8.0\DataAccessLayer.pdb
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\ProductsMicroService.API\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.csproj.AssemblyReference.cache
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\ProductsMicroService.API\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\ProductsMicroService.API\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.AssemblyInfoInputs.cache
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\ProductsMicroService.API\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.AssemblyInfo.cs
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\ProductsMicroService.API\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.csproj.CoreCompileInputs.cache
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\ProductsMicroService.API\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.dll
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\ProductsMicroService.API\DataAccessLayer\obj\Debug\net8.0\refint\DataAccessLayer.dll
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\ProductsMicroService.API\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.pdb
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\ProductsMicroService.API\DataAccessLayer\obj\Debug\net8.0\ref\DataAccessLayer.dll
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\ProductsMicroService.API\DataAccessLayer\bin\Debug\net8.0\DataAccessLayer.runtimeconfig.json
+E:\GUSTAVO\CursoTI\Micro-Service-DDD-DevOps-Udemy\ProductsMicroService.API\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.genruntimeconfig.cache
